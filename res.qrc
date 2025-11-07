@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/">
+        <file>imgs/103.bmp</file>
+        <file>imgs/430.bmp</file>
+        <file>imgs/BiFonts.png</file>
+        <file>imgs/BLD.BMP</file>
+        <file>imgs/CarbonSave.png</file>
+        <file>imgs/CodiconWordWrap.png</file>
+        <file>imgs/DBLUNDR.BMP</file>
+        <file>imgs/FluentClipboardPaste20Regular.png</file>
+        <file>imgs/FluentDualScreenStatusBar24Regular.png</file>
+        <file>imgs/FluentMdl2CustomizeToolbar.png</file>
+        <file>imgs/IcBaselineFormatListNumbered.png</file>
+        <file>imgs/IcomoonFreeExit.png</file>
+        <file>imgs/ITL.BMP</file>
+        <file>imgs/MaterialSymbolsContentPasteSearch.png</file>
+        <file>imgs/MaterialSymbolsFileCopyOutlineSharp.png</file>
+        <file>imgs/MaterialSymbolsFolderOpenOutlineSharp.png</file>
+        <file>imgs/MaterialSymbolsHomeStorageOutline.png</file>
+        <file>imgs/MaterialSymbolsNewWindow.png</file>
+        <file>imgs/RiDeviceRecoverLine.png</file>
+        <file>imgs/StreamlineComputerStorageFloppyDiskDiskFloppyElectronicsDeviceDiscComputer.png</file>
+        <file>imgs/TablerCut.png</file>
+        <file>imgs/TablerReplace.png</file>
+        <file>imgs/TdesignRollback.png</file>
+        <file>imgs/UNDRLN.BMP</file>
+        <file>imgs/WORDUNDR.BMP</file>
+    </qresource>
+</RCC>
