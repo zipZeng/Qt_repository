@@ -59,6 +59,14 @@ private slots:
 
     void on_actionFont_triggered();
 
+    void on_actionToolbar_triggered();
+
+    void on_actionSatusBar_triggered();
+
+    void on_actionSelectAll_triggered();
+
+    void on_actionExit_triggered();
+
 private:
     Ui::MainWindow *ui;
 
