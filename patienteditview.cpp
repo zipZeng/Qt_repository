@@ -22,7 +22,10 @@ PatientEditView::PatientEditView(QWidget *parent, int index) :
     dataMapper->addMapping(ui->dbDateEditDOB,tabModel->fieldIndex("DOB"));
     dataMapper->addMapping(ui->dbComboSex,tabModel->fieldIndex("SEX"));
     dataMapper->addMapping(ui->dbCreatedTimeStamp,tabModel->fieldIndex("CREATEDTIMESTAMP"));
+
     dataMapper->setCurrentIndex(index);
+
+    ui->dbEditID->setEnabled(false);
 }
 
 PatientEditView::~PatientEditView()

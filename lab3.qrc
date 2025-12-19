@@ -3,5 +3,9 @@
         <file>imgs/IcSharpKeyboardReturn.png</file>
         <file>imgs/MaterialSymbolsLoginSharp.png</file>
         <file>imgs/MaterialSymbolsLogoutSharp.png</file>
+        <file>imgs/MaterialSymbolsAddBoxOutlineSharp.png</file>
+        <file>imgs/MaterialSymbolsDeleteOutline.png</file>
+        <file>imgs/MaterialSymbolsEditOutline.png</file>
+        <file>imgs/MaterialSymbolsFindInPageOutline.png</file>
     </qresource>
 </RCC>
