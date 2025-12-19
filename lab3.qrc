@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>imgs/IcSharpKeyboardReturn.png</file>
+        <file>imgs/MaterialSymbolsLoginSharp.png</file>
+        <file>imgs/MaterialSymbolsLogoutSharp.png</file>
+    </qresource>
+</RCC>
