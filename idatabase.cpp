@@ -50,10 +50,14 @@ bool IDatabase::searchPatient(QString filter)
 
 bool IDatabase::deleteCurrentPatient()
 {
-    QModelIndex curIndex=thePatientSelection->currentIndex();//获取当前选择单元格的模型索引
-    patientTabModel->removeRow(curIndex.row());
-    patientTabModel->submitAll();
-    patientTabModel->select();
+    if (!thePatientSelection) return false; // 增加空指针判断
+       QModelIndex curIndex = thePatientSelection->currentIndex();
+       if (!curIndex.isValid()) return false; // 增加索引有效性判断
+
+       if (patientTabModel->removeRow(curIndex.row())) {
+           return patientTabModel->submitAll() && patientTabModel->select();
+       }
+       return false; // 明确返回值
 }
 
 bool IDatabase::submitPatientEdit()
