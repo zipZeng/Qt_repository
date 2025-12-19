@@ -26,7 +26,15 @@ private:
     QSqlDatabase database;
     void ininDatabase();
 
+
+
 signals:
+
+
+public:
+    bool initPatientModel();
+    QSqlTableModel *patientTabModel;//数据模型
+    QItemSelectionModel*thePatientSelection;//选择模型
 
 };
 
